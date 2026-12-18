@@ -7,22 +7,24 @@
   <style>
     html, body {
       margin: 0;
-      padding: 0;
+      padding: 4px 8px;
+      box-sizing: border-box;
       background-color: transparent;
       display: flex;
       align-items: center;
       justify-content: center;
-      height: 100vh;
-      overflow: hidden;
+      width: 100%;
+      min-height: 100%;
       user-select: none;
       pointer-events: none;
     }
     #custom-clock {
       font-family: "Bookman Old Style", Bookman, "URW Bookman L", "ITC Bookman", Georgia, serif;
-      font-size: 10px;
+      font-size: clamp(13px, 4.5vw, 18px);
       font-weight: 700;
       color: #000000;
-      white-space: nowrap;
+      text-align: center;
+      line-height: 1.2;
     }
   </style>
 </head>
