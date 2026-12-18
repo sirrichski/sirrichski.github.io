@@ -20,7 +20,7 @@
     }
     #custom-clock {
       font-family: "Bookman Old Style", Bookman, "URW Bookman L", "ITC Bookman", Georgia, serif;
-      font-size: clamp(12px, 4vw, 18px);
+      font-size: clamp(11px, 3.5vw, 16px);
       font-weight: 700;
       color: #000000;
       text-align: center;
@@ -50,7 +50,7 @@
         hour12: true
       }).toLowerCase().replace(/\s+/g, '');
 
-      const tzRaw = now.toLocaleTimeString('en-US', {
+      const tzPart = now.toLocaleTimeString('en-US', {
         timeZone: tz,
         timeZoneName: 'short'
       }).split(' ').pop().toLowerCase();
