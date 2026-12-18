@@ -54,7 +54,6 @@
         timeZone: tz,
         timeZoneName: 'short'
       }).split(' ').pop().toLowerCase();
-      const tzPart = tzRaw.charAt(0).toLowerCase() + tzRaw.slice(1);
 
       document.getElementById('custom-clock').textContent = `${datePart}, ${timePart} ${tzPart}`;
     }
