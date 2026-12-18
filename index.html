@@ -20,7 +20,7 @@
     }
     #custom-clock {
       font-family: "Bookman Old Style", Bookman, "URW Bookman L", "ITC Bookman", Georgia, serif;
-      font-size: clamp(12px, 4vw, 16px);
+      font-size: clamp(12px, 4vw, 18px);
       font-weight: 700;
       color: #000000;
       text-align: center;
@@ -54,7 +54,7 @@
         timeZone: tz,
         timeZoneName: 'short'
       }).split(' ').pop().toLowerCase();
-      const tzPart = tzRaw.charAt(0).toUpperCase() + tzRaw.slice(1);
+      const tzPart = tzRaw.charAt(0).toLowerCase() + tzRaw.slice(1);
 
       document.getElementById('custom-clock').textContent = `${datePart}, ${timePart} ${tzPart}`;
     }
