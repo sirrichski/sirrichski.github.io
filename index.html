@@ -50,12 +50,7 @@
         hour12: true
       }).toLowerCase().replace(/\s+/g, '');
 
-      const tzPart = now.toLocaleTimeString('en-US', {
-        timeZone: tz,
-        timeZoneName: 'short'
-      }).split(' ').pop().toLowerCase();
-
-      document.getElementById('custom-clock').textContent = `${datePart}, ${timePart} ${tzPart}`;
+      document.getElementById('custom-clock').textContent = `${datePart}, ${timePart} ET`;
     }
 
     updateClock();
